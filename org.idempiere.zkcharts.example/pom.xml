@@ -1,0 +1,25 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	<parent>
+		<groupId>org.idempiere</groupId>
+		<artifactId>org.idempiere.repository.example.parent</artifactId>
+		<version>${revision}</version>
+		<relativePath>../parent-repository-pom.xml</relativePath>
+	</parent>
+	<repositories>
+		<repository>
+		<id>ZK PE/EE Evaluation</id>
+		<url>https://mavensync.zkoss.org/eval/</url>
+		</repository>
+	</repositories>
+	<dependencies>
+		<dependency>
+			<groupId>org.zkoss.chart</groupId>
+			<artifactId>zkcharts</artifactId>
+			<version>12.2.0.0-Eval</version>
+		</dependency>
+	</dependencies>
+	<artifactId>org.idempiere.zkcharts.example</artifactId>
+	<packaging>eclipse-plugin</packaging>	
+</project>

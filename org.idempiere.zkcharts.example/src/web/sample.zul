@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<zk>
+	<window apply="org.idempiere.zkcharts.example.TestComposer">
+		<charts id="chart" type="spline"
+			title="Monthly Average Temperature"/>
+	</window>
+</zk>

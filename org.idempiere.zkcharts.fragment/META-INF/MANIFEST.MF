@@ -1,0 +1,19 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: zk charts fragment
+Bundle-SymbolicName: org.idempiere.zkcharts.fragment
+Bundle-Version: 12.0.0.qualifier
+Bundle-Vendor: iDempiere Community
+Bundle-RequiredExecutionEnvironment: JavaSE-17
+Bundle-ClassPath: .,
+ lib/zkcharts.jar
+Fragment-Host: org.adempiere.ui.zk
+Eclipse-BundleShape: dir
+Automatic-Module-Name: org.idempiere.zkcharts.fragment
+Export-Package: org.zkoss.chart,
+ org.zkoss.chart.impl,
+ org.zkoss.chart.model,
+ org.zkoss.chart.options3D,
+ org.zkoss.chart.plotOptions,
+ org.zkoss.chart.util,
+ org.zkoss.chart.wpd
